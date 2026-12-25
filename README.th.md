@@ -14,6 +14,9 @@
   <a href="https://apps.microsoft.com/detail/9N1MC4HW7R8V">
     <img src="https://img.shields.io/badge/Microsoft_Store-Download_Now-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Store" />
   </a>
+  <a href="https://nowspin.netlify.app">
+    <img src="https://img.shields.io/badge/Website-nowspin.netlify.app-F97316?style=flat-square&logo=netlify&logoColor=white" alt="Website" />
+  </a>
   <img src="https://img.shields.io/badge/Tauri-v2-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri v2" />
   <img src="https://img.shields.io/badge/Rust-Core_Backend-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react" alt="React 19" />
@@ -22,7 +25,7 @@
   <img src="https://img.shields.io/badge/Windows_11-SMTC_%26_Win32-0078D6?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11" />
 </p>
 
-> **Closed-Source Showcase:** แอปนี้เปิดดาวน์โหลดจริงแล้วบน **[Microsoft Store](https://apps.microsoft.com/detail/9N1MC4HW7R8V)** ซอร์สโค้ดหลักเก็บอยู่ใน Private Repository เพื่อป้องกันการคัดลอกโดยไม่ได้รับอนุญาต สามารถขอดู Code Walkthrough เพิ่มเติมได้ในรอบสัมภาษณ์ครับ
+> **Closed-Source Showcase:** แอปนี้เปิดดาวน์โหลดจริงแล้วบน **[Microsoft Store](https://apps.microsoft.com/detail/9N1MC4HW7R8V)** และเว็บไซต์ **[nowspin.netlify.app](https://nowspin.netlify.app)** ซอร์สโค้ดหลักเก็บอยู่ใน Private Repository เพื่อป้องกันการคัดลอกโดยไม่ได้รับอนุญาต สามารถขอดู Code Walkthrough เพิ่มเติมได้ในรอบสัมภาษณ์ครับ
 
 ---
 
@@ -129,10 +132,10 @@ flowchart LR
 | **Native Backend** | **Rust**, **Tauri v2**, `windows` crate (`0.61` WinRT SMTC, Win32 DWM/GDI, Core Audio, `Services_Store`), `blake3`, `lru`, `image` |
 | **Frontend UI** | React 19, TypeScript 5.8, Tailwind CSS v4, Zustand 5, Lucide React, Vite 8 |
 | **Desktop Integrations** | System Tray, Global Shortcuts (`Ctrl+Alt+M`), Autostart, Persistent Store, Single Instance |
-| **Distribution** | [Microsoft Store (`9N1MC4HW7R8V`)](https://apps.microsoft.com/detail/9N1MC4HW7R8V) — Packaged x64 MSIX |
+| **Distribution** | [Microsoft Store (`9N1MC4HW7R8V`)](https://apps.microsoft.com/detail/9N1MC4HW7R8V) (Packaged x64 MSIX), Netlify ([nowspin.netlify.app](https://nowspin.netlify.app)) |
 
 ---
 
 <p align="center">
-  <sub>© 2026 NowSpin · ดาวน์โหลดได้บน <a href="https://apps.microsoft.com/detail/9N1MC4HW7R8V">Microsoft Store</a> · <a href="README.md">View English Documentation</a></sub>
+  <sub>© 2026 NowSpin · <a href="https://apps.microsoft.com/detail/9N1MC4HW7R8V">Microsoft Store</a> · <a href="https://nowspin.netlify.app">เว็บไซต์</a> · <a href="README.md">View English Documentation</a></sub>
 </p>
